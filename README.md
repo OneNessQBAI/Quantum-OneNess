@@ -1,5 +1,6 @@
 
-https://github.com/OneNessQBAI/Quantum-OneNess/blob/main/Quantum%20OneNess.png?raw=true
+<img width="1672" height="941" alt="Quantum OneNess" src="https://github.com/user-attachments/assets/902249c9-99f8-4c21-8ded-251a84e4e759" />
+
 
 # QUANTUM ONENESS
 ## A New Language. A New Architecture of Computation.
