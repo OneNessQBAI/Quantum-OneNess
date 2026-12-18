@@ -1,0 +1,311 @@
+# QUANTUM ONENESS
+## OPEN SOURCE SOFTWARE LICENSE AND PROJECT LICENSING POLICY
+
+**Project:** Quantum OneNess  
+**Software Package:** `oneness`  
+**Runtime:** Quantum OneNess Runtime  
+**Developer:** OneNess Technologies  
+**Website:** https://www.onenesstech.ca  
+**License:** Apache License, Version 2.0  
+**SPDX Identifier:** Apache-2.0
+
+---
+
+# PART I — OFFICIAL SOFTWARE LICENSE
+
+Quantum OneNess is distributed under the **Apache License, Version 2.0 (January 2004)**.
+
+The complete, authoritative license text must be included in the repository's root directory in a file named:
+
+`LICENSE`
+
+The LICENSE file must contain the complete, unmodified official Apache License 2.0 text.
+
+Official license:
+
+https://www.apache.org/licenses/LICENSE-2.0.txt
+
+The following project-specific policy supplements the official license. It does not modify or replace any provision of Apache License 2.0.
+
+---
+
+# PART II — SCOPE OF THE LICENSE
+
+Unless a file or component contains a different explicit license notice, this license applies to the Quantum OneNess software source code distributed by OneNess Technologies, including:
+
+1. Quantum OneNess programming language implementation.
+2. OneNess runtime.
+3. Algebraic Computation Middleware (ACM).
+4. V-Qubit software engine.
+5. Photon mathematical representation software.
+6. ThreadNet virtual execution framework.
+7. Mathematical Execution Engine.
+8. AMIR mathematical intelligence and reduction software.
+9. MRS mathematical reduction engine.
+10. ANT advanced number theory engine.
+11. FAME fractional and exact mathematics engine.
+12. MMS molecular and material structure engine.
+13. MAID algorithm intelligence and discovery software.
+14. MEG mathematical execution graph.
+15. MPV mathematical proof and verification software.
+16. SSD-backed mathematical persistence modules.
+17. Agentic Fusion software.
+18. POSE and RECOVER software components.
+19. Language compiler, interpreter, parser, and associated APIs.
+20. Command-line interfaces, developer utilities, and supported integration modules.
+21. Source code, tests, examples, and software documentation expressly distributed under this license.
+
+Individual components may contain separate third-party licenses. Those licenses remain applicable to their respective components.
+
+# PART III — PERMISSIONS
+
+Subject to the official Apache License 2.0 terms, users may:
+
+### 1. Use
+
+Use Quantum OneNess for personal, academic, educational, research, governmental, institutional, and commercial purposes.
+
+### 2. Study
+
+Inspect, analyze, and study the source code, programming language architecture, computational methods, mathematical representations, and software implementation.
+
+### 3. Modify
+
+Modify the source code, develop extensions, create derivative works, implement additional functionality, and adapt the software to different environments.
+
+### 4. Redistribute
+
+Redistribute original or modified copies in source or compiled form, including through public repositories, software registries, package managers, and commercial distribution channels.
+
+### 5. Commercial Use
+
+Use the software in commercial applications, products, services, infrastructure, research systems, and business environments.
+
+### 6. Integration
+
+Integrate the software into other applications, programming environments, computational frameworks, and software products, subject to the applicable license obligations.
+
+### 7. Private Development
+
+Develop private modifications and internal implementations without an obligation under Apache-2.0 to publish those modifications.
+
+### 8. Distribution of Derivative Products
+
+Distribute products incorporating Quantum OneNess, including products offered for sale, provided the applicable copyright, license, and NOTICE obligations are fulfilled.
+
+---
+
+# PART IV — REDISTRIBUTION REQUIREMENTS
+
+Anyone redistributing Quantum OneNess or a derivative work must comply with the official Apache License 2.0.
+
+In particular:
+
+1. Include a copy of the Apache License 2.0.
+2. Preserve applicable copyright notices.
+3. Preserve applicable patent, trademark, and attribution notices, subject to the license.
+4. Identify modified files where required by the license.
+5. Include applicable NOTICE file contents when redistributing.
+6. Respect the licensing requirements of third-party dependencies.
+7. Do not represent modified software as an official OneNess Technologies release without authorization.
+8. Do not remove or falsify existing authorship or licensing notices.
+
+Modified versions may be distributed under different terms for the modifications and derivative work, provided the original Apache-2.0 requirements are respected.
+
+---
+
+# PART V — PATENT RIGHTS
+
+The project is distributed under Apache License 2.0, including its express contributor patent-license provisions.
+
+The patent grant is limited to the scope defined by Section 3 of Apache License 2.0.
+
+This license does not grant rights to patents outside that defined scope.
+
+The patent-termination provisions of the official Apache License 2.0 apply.
+
+Nothing in this supplemental policy expands or overrides those provisions.
+
+---
+
+# PART VI — TRADEMARKS AND BRAND IDENTITY
+
+The following names and branding identify the project and its developer:
+
+- Quantum OneNess
+- OneNess
+- OneNess Technologies
+- Quantum OneNess Runtime
+- OneNess Technologies logo
+- Associated official visual identity and branding.
+
+Apache License 2.0 does not grant trademark rights.
+
+Users may accurately identify the software as Quantum OneNess and state that their products are based on, compatible with, or derived from the project.
+
+However, the software license does not grant permission to:
+
+1. Claim that an independently modified distribution is the official OneNess Technologies release.
+2. Use official logos in a manner that implies sponsorship or endorsement.
+3. Misrepresent affiliation with OneNess Technologies.
+4. Register confusingly similar project or company branding.
+5. Misrepresent authorship, origin, or official certification.
+
+Descriptive references to the project are permitted.
+
+---
+
+# PART VII — THIRD-PARTY SOFTWARE AND DEPENDENCIES
+
+Quantum OneNess may integrate with external software, libraries, development environments, mathematical engines, and quantum computing frameworks.
+
+Examples may include:
+
+- Python.
+- NumPy.
+- Cirq.
+- Qiskit.
+- SymPy.
+- Cryptography libraries.
+- Scientific computing libraries.
+- Storage drivers.
+- Optional GPU and hardware interfaces.
+
+Each third-party component remains subject to its own license.
+
+The Quantum OneNess license does not replace, override, or relicense third-party software.
+
+A distribution must maintain appropriate third-party license and attribution information.
+
+---
+
+# PART VIII — CONTRIBUTIONS
+
+Contributions are welcome from developers, researchers, engineers, mathematicians, students, and open-source collaborators.
+
+Unless a separate written agreement states otherwise, a contribution intentionally submitted for inclusion in the project is submitted under the terms and definitions of Apache License 2.0.
+
+Contributors must have the legal right to submit the code, documentation, or other materials they contribute.
+
+Contributors must not knowingly submit:
+
+- Unauthorized proprietary code.
+- Stolen source code.
+- Code copied in violation of another license.
+- Confidential third-party materials.
+- Malicious software.
+- Materials containing unauthorized personal information.
+
+OneNess Technologies may establish separate contribution guidelines, code review standards, and contributor agreements.
+
+A contribution does not automatically transfer ownership of the contributor's copyright.
+
+---
+
+# PART IX — NO WARRANTY
+
+Quantum OneNess is provided under the warranty disclaimer in Section 7 of Apache License 2.0.
+
+The software is provided on an "AS IS" basis, without warranties or conditions of any kind, whether express or implied, to the extent permitted by applicable law.
+
+No guarantee is made that the software:
+
+- Will operate without interruption.
+- Will be free of defects.
+- Will meet every user's requirements.
+- Will produce a particular mathematical result.
+- Will achieve a particular computational speed.
+- Will provide a particular memory reduction.
+- Will solve every computationally difficult problem.
+- Will provide compatibility with every hardware configuration.
+- Will produce experimentally verified quantum behavior.
+
+Users are responsible for evaluating the software and validating its outputs before relying on them.
+
+---
+
+# PART X — LIMITATION OF LIABILITY
+
+The limitation-of-liability provisions in Section 8 of Apache License 2.0 apply.
+
+To the extent permitted by applicable law, the developers and contributors are not liable for damages arising from use of the software, including loss of data, business interruption, system failure, inaccurate calculations, or other consequential damages.
+
+Nothing in this supplemental policy excludes liability that cannot legally be excluded under applicable law.
+
+---
+
+# PART XI — SCIENTIFIC AND COMPUTATIONAL CLAIMS
+
+Quantum OneNess includes experimental and evolving computational technologies.
+
+These may include V-Qubits, mathematical photon representations, algebraic computation, mathematical reduction, symbolic execution, and cryptographic research demonstrations.
+
+The license does not constitute a guarantee or certification of scientific performance.
+
+Statements concerning performance, quantum properties, exact bit transportation, computational complexity, cryptographic recovery, material science, or mathematical breakthroughs must be evaluated according to reproducible technical evidence.
+
+A demonstration using a reduced-size or controlled test problem does not establish equivalent performance against arbitrary real-world problems.
+
+Users must independently verify results before deploying the software in safety-critical, financial, cryptographic, scientific, or production environments.
+
+---
+
+# PART XII — SECURITY AND RESPONSIBLE USE
+
+Users are responsible for complying with applicable laws and regulations when using Quantum OneNess.
+
+The project is intended for legitimate software development, scientific research, mathematical exploration, education, testing, and authorized security research.
+
+Users must obtain appropriate authorization before testing systems, cryptographic implementations, keys, devices, or data that they do not own or control.
+
+The software license does not provide authorization to access third-party systems or information.
+
+---
+
+# PART XIII — LICENSE IDENTIFICATION
+
+The official license identifier is:
+
+`Apache-2.0`
+
+Recommended source-file header:
+
+Copyright [YEAR] [COPYRIGHT HOLDER]
+
+SPDX-License-Identifier: Apache-2.0
+
+For files distributed under the project license, the recommended header should be included in the appropriate source-code comment format.
+
+The copyright holder must be identified accurately. If OneNess Technologies owns the applicable copyright, it may be identified as the copyright holder. Otherwise, the appropriate individual or legal entity must be named.
+
+---
+
+# PART XIV — OFFICIAL PROJECT INFORMATION
+
+Project: Quantum OneNess
+
+Package: oneness
+
+Developer: OneNess Technologies
+
+Website: https://www.onenesstech.ca
+
+Installation:
+
+`pip install oneness`
+
+License: Apache License 2.0
+
+SPDX: Apache-2.0
+
+Official license text:
+
+https://www.apache.org/licenses/LICENSE-2.0.txt
+
+---
+
+**Quantum OneNess — One Language. A New Approach to Computation.**
+
+Copyright [YEAR] [COPYRIGHT HOLDER].
+
+Licensed under the Apache License, Version 2.0.
