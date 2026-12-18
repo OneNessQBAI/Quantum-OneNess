@@ -1,311 +1,198 @@
+
+
+
+
+
+
 # QUANTUM ONENESS
-## OPEN SOURCE SOFTWARE LICENSE AND PROJECT LICENSING POLICY
+## A New Language. A New Architecture of Computation.
 
-**Project:** Quantum OneNess  
-**Software Package:** `oneness`  
-**Runtime:** Quantum OneNess Runtime  
-**Developer:** OneNess Technologies  
-**Website:** https://www.onenesstech.ca  
-**License:** Apache License, Version 2.0  
-**SPDX Identifier:** Apache-2.0
+**Developed by OneNess Technologies**  
+www.onenesstech.ca
 
----
+### Beyond Conventional Computing
 
-# PART I — OFFICIAL SOFTWARE LICENSE
+Quantum OneNess is an innovative programming language and computational architecture designed to rethink how information, mathematics, and computation interact.
 
-Quantum OneNess is distributed under the **Apache License, Version 2.0 (January 2004)**.
+Rather than treating every difficult problem as an instruction to perform millions, billions, or trillions of conventional operations, OneNess introduces a mathematical-first approach: computational instructions are translated into structured mathematical representations, algebraic operations, symbolic expressions, and verifiable execution paths.
 
-The complete, authoritative license text must be included in the repository's root directory in a file named:
+Its vision is to move computation beyond conventional instruction-by-instruction processing toward a unified environment where mathematical structure can become the execution model itself.
 
-`LICENSE`
+**OneNess is not simply another Python wrapper. It is an independent language and an evolving computational ecosystem.**
 
-The LICENSE file must contain the complete, unmodified official Apache License 2.0 text.
+### 1. V-Qubits: A New Approach to Information Representation
 
-Official license:
+At the heart of the OneNess architecture is its V-Qubit technology.
 
-https://www.apache.org/licenses/LICENSE-2.0.txt
+V-Qubits provide virtual, structured representations of quantum-inspired information, enabling operations and representations involving:
 
-The following project-specific policy supplements the official license. It does not modify or replace any provision of Apache License 2.0.
+- Superposition-inspired mathematical states.
+- Structured quantum-state representations.
+- Fusion and decomposition.
+- Reversible computational operations.
+- State recovery and verification.
+- Mathematical representation of large information spaces.
+- Bit transportation and reconstruction protocols.
 
----
+OneNess explores exact bit transportation through its V-Qubit architecture, with the objective of preserving the original information through encoding, transmission, and recovery.
 
-# PART II — SCOPE OF THE LICENSE
+Its transport architecture is designed around exact fidelity, verification, and integrity auditing.
 
-Unless a file or component contains a different explicit license notice, this license applies to the Quantum OneNess software source code distributed by OneNess Technologies, including:
+This is a distinct computational approach from conventional data movement. Physical quantum teleportation, where claimed, must be distinguished from classical bit transfer and virtual-state simulation.
 
-1. Quantum OneNess programming language implementation.
-2. OneNess runtime.
-3. Algebraic Computation Middleware (ACM).
-4. V-Qubit software engine.
-5. Photon mathematical representation software.
-6. ThreadNet virtual execution framework.
-7. Mathematical Execution Engine.
-8. AMIR mathematical intelligence and reduction software.
-9. MRS mathematical reduction engine.
-10. ANT advanced number theory engine.
-11. FAME fractional and exact mathematics engine.
-12. MMS molecular and material structure engine.
-13. MAID algorithm intelligence and discovery software.
-14. MEG mathematical execution graph.
-15. MPV mathematical proof and verification software.
-16. SSD-backed mathematical persistence modules.
-17. Agentic Fusion software.
-18. POSE and RECOVER software components.
-19. Language compiler, interpreter, parser, and associated APIs.
-20. Command-line interfaces, developer utilities, and supported integration modules.
-21. Source code, tests, examples, and software documentation expressly distributed under this license.
+### 2. Photon Mathematics and High-Density Information Representation
 
-Individual components may contain separate third-party licenses. Those licenses remain applicable to their respective components.
+OneNess introduces a Photon module intended to explore high-density mathematical representations of information.
 
-# PART III — PERMISSIONS
+Its research direction includes representing large information structures through compact mathematical descriptions, density representations, ordering, and verification.
 
-Subject to the official Apache License 2.0 terms, users may:
+The architecture investigates representations involving up to 1,000 bits in a photon-related computational model, with the goal of reducing the storage and computational overhead associated with conventional representations.
 
-### 1. Use
+This is an experimental architectural capability, not yet a claim that a physical photon has been demonstrated to independently store and transmit 1,000 arbitrary classical bits.
 
-Use Quantum OneNess for personal, academic, educational, research, governmental, institutional, and commercial purposes.
+The distinction between mathematical representation, physical encoding, and experimentally verified photon communication remains explicit.
 
-### 2. Study
+### 3. Algebraic Computation: Translating Problems Into Mathematics
 
-Inspect, analyze, and study the source code, programming language architecture, computational methods, mathematical representations, and software implementation.
+The Algebraic Computation Middleware (ACM) introduces a different approach to executing computational workloads.
 
-### 3. Modify
+Instead of immediately processing every instruction through conventional numerical operations, ACM translates supported computations into mathematical intermediate representations.
 
-Modify the source code, develop extensions, create derivative works, implement additional functionality, and adapt the software to different environments.
+These can include:
 
-### 4. Redistribute
+- Equations and algebraic expressions.
+- Matrices and tensors.
+- Symbolic operations.
+- Exact fractions and rational arithmetic.
+- Mathematical operators.
+- Dependency graphs.
+- Reversible transformations.
+- Structured computational representations.
 
-Redistribute original or modified copies in source or compiled form, including through public repositories, software registries, package managers, and commercial distribution channels.
+The objective is to identify mathematical shortcuts that can reduce enormous computational workloads.
 
-### 5. Commercial Use
+A problem that appears to require years of brute-force computation may contain mathematical structure that permits a significantly smaller solution.
 
-Use the software in commercial applications, products, services, infrastructure, research systems, and business environments.
+OneNess is designed to search for that structure, derive the transformation, execute it, and verify the result.
 
-### 6. Integration
+### 4. AMIR: Advanced Mathematical Intelligence and Reduction
 
-Integrate the software into other applications, programming environments, computational frameworks, and software products, subject to the applicable license obligations.
+The next generation of OneNess introduces AMIR, an advanced mathematical intelligence and computational reduction layer.
 
-### 7. Private Development
+AMIR investigates whether difficult computational problems can be reduced through mathematical identities, factorization, symmetry, algebraic decomposition, number theory, and exact symbolic methods.
 
-Develop private modifications and internal implementations without an obligation under Apache-2.0 to publish those modifications.
+Its research domains include:
 
-### 8. Distribution of Derivative Products
+- Elliptic curve mathematics.
+- Number theory and modular arithmetic.
+- Large-scale search-space reduction.
+- Molecular and material science.
+- Cubic crystal structures.
+- Mathematical density and geometry.
+- Matrix and tensor computation.
+- Optimization and equation solving.
 
-Distribute products incorporating Quantum OneNess, including products offered for sale, provided the applicable copyright, license, and NOTICE obligations are fulfilled.
+The objective is not simply to make a large computation appear smaller. It is to discover and verify a mathematically equivalent operation that genuinely reduces the work.
 
----
+### 5. Demonstrated 40-Bit Weak-Seed Recovery
 
-# PART IV — REDISTRIBUTION REQUIREMENTS
+OneNess includes a working elliptic-curve recovery demonstration using a controlled 40-bit weak-key test.
 
-Anyone redistributing Quantum OneNess or a derivative work must comply with the official Apache License 2.0.
+The following is the recorded output from:
 
-In particular:
+`oneness demo --bits 40`
 
-1. Include a copy of the Apache License 2.0.
-2. Preserve applicable copyright notices.
-3. Preserve applicable patent, trademark, and attribution notices, subject to the license.
-4. Identify modified files where required by the license.
-5. Include applicable NOTICE file contents when redistributing.
-6. Respect the licensing requirements of third-party dependencies.
-7. Do not represent modified software as an official OneNess Technologies release without authorization.
-8. Do not remove or falsify existing authorship or licensing notices.
+**Recorded demonstration results:**
 
-Modified versions may be distributed under different terms for the modifications and derivative work, provided the original Apache-2.0 requirements are respected.
+| Measurement | Result |
+|---|---:|
+| Test key size | 40 bits |
+| Recovery successful | Yes |
+| Recovered key hash matches reference | Yes |
+| Independent verification flag | True |
+| Table entries | 741,456 |
+| Table generation time | 4.22 seconds |
+| Solve time | 10.709 seconds |
+| Total wall time | 15.23 seconds |
+| Audit verification | Passed |
+| Tampered ledger rejected | Yes |
+| Digital signature verification | Passed |
 
----
+The demonstration reports that the recovered key's SHA-256 hash matches the reference key hash, and that the recovery verification succeeded.
 
-# PART V — PATENT RIGHTS
+This is an important proof of concept for OneNess's weak-seed recovery, elliptic-curve testing, mathematical execution, and audit mechanisms.
 
-The project is distributed under Apache License 2.0, including its express contributor patent-license provisions.
+**Important technical distinction:** This demonstrates recovery in a controlled 40-bit test environment. It does not establish a general method for recovering arbitrary production elliptic-curve private keys from public keys. The test uses a small search space and should not be represented as breaking modern cryptographic security.
 
-The patent grant is limited to the scope defined by Section 3 of Apache License 2.0.
+### 6. ThreadNet and SSD-Backed Mathematical Computing
 
-This license does not grant rights to patents outside that defined scope.
+OneNess also explores a different execution architecture through ThreadNet and SSD-backed mathematical persistence.
 
-The patent-termination provisions of the official Apache License 2.0 apply.
+ThreadNet is designed to organize virtual computational threads and mathematical dependencies.
 
-Nothing in this supplemental policy expands or overrides those provisions.
+The SSD engine provides persistent storage for mathematical representations, intermediate results, execution journals, and recovery information.
 
----
+The architecture aims to reduce unnecessary RAM consumption through:
 
-# PART VI — TRADEMARKS AND BRAND IDENTITY
+- Lazy mathematical evaluation.
+- Structured storage.
+- Streaming execution.
+- Symbolic persistence.
+- Mathematical caching.
+- Dependency-aware scheduling.
+- Recovery and integrity verification.
 
-The following names and branding identify the project and its developer:
+The objective is to make large mathematical workloads more manageable without requiring every intermediate representation to remain expanded in RAM.
 
-- Quantum OneNess
-- OneNess
-- OneNess Technologies
-- Quantum OneNess Runtime
-- OneNess Technologies logo
-- Associated official visual identity and branding.
+### 7. A Unified Programming Ecosystem
 
-Apache License 2.0 does not grant trademark rights.
+Quantum OneNess combines its language and computational architecture into one expanding ecosystem.
 
-Users may accurately identify the software as Quantum OneNess and state that their products are based on, compatible with, or derived from the project.
+Its components include:
 
-However, the software license does not grant permission to:
+- OneNess programming language.
+- ACM Algebraic Computation Middleware.
+- V-Qubit engine.
+- Photon mathematical representation.
+- ThreadNet virtual execution.
+- SSD-backed computation infrastructure.
+- AMIR mathematical intelligence.
+- Exact fractional and symbolic mathematics.
+- Agentic Fusion.
+- POSE and RECOVER.
+- Cryptographic testing and verification.
+- Mathematical execution journals and seals.
 
-1. Claim that an independently modified distribution is the official OneNess Technologies release.
-2. Use official logos in a manner that implies sponsorship or endorsement.
-3. Misrepresent affiliation with OneNess Technologies.
-4. Register confusingly similar project or company branding.
-5. Misrepresent authorship, origin, or official certification.
+The architecture is intended to support Python and quantum-circuit interoperability while providing its own language-level programming model.
 
-Descriptive references to the project are permitted.
+### 8. The Vision
 
----
+Conventional computing often approaches a difficult problem by increasing the amount of computation.
 
-# PART VII — THIRD-PARTY SOFTWARE AND DEPENDENCIES
+Quantum OneNess asks a different question:
 
-Quantum OneNess may integrate with external software, libraries, development environments, mathematical engines, and quantum computing frameworks.
+**What if the problem can be mathematically transformed so that the enormous computation is no longer necessary?**
 
-Examples may include:
+What if the solution is hidden in an algebraic relationship, a mathematical invariant, a symbolic transformation, or a more efficient representation?
 
-- Python.
-- NumPy.
-- Cirq.
-- Qiskit.
-- SymPy.
-- Cryptography libraries.
-- Scientific computing libraries.
-- Storage drivers.
-- Optional GPU and hardware interfaces.
+That is the direction of OneNess.
 
-Each third-party component remains subject to its own license.
+It is an ambitious approach to the future of computing: bringing programming languages, algebraic mathematics, virtual quantum representations, mathematical reduction, and verifiable execution together.
 
-The Quantum OneNess license does not replace, override, or relicense third-party software.
-
-A distribution must maintain appropriate third-party license and attribution information.
+**Quantum OneNess — Compute Smarter. Represent More. Discover New Ways to Solve.**
 
 ---
 
-# PART VIII — CONTRIBUTIONS
+### INSTALLATION
 
-Contributions are welcome from developers, researchers, engineers, mathematicians, students, and open-source collaborators.
+```bash
+pip install oneness
+```
 
-Unless a separate written agreement states otherwise, a contribution intentionally submitted for inclusion in the project is submitted under the terms and definitions of Apache License 2.0.
+### DEVELOPED BY
 
-Contributors must have the legal right to submit the code, documentation, or other materials they contribute.
+**OneNess Technologies**
 
-Contributors must not knowingly submit:
+🌐 https://www.onenesstech.ca
 
-- Unauthorized proprietary code.
-- Stolen source code.
-- Code copied in violation of another license.
-- Confidential third-party materials.
-- Malicious software.
-- Materials containing unauthorized personal information.
-
-OneNess Technologies may establish separate contribution guidelines, code review standards, and contributor agreements.
-
-A contribution does not automatically transfer ownership of the contributor's copyright.
-
----
-
-# PART IX — NO WARRANTY
-
-Quantum OneNess is provided under the warranty disclaimer in Section 7 of Apache License 2.0.
-
-The software is provided on an "AS IS" basis, without warranties or conditions of any kind, whether express or implied, to the extent permitted by applicable law.
-
-No guarantee is made that the software:
-
-- Will operate without interruption.
-- Will be free of defects.
-- Will meet every user's requirements.
-- Will produce a particular mathematical result.
-- Will achieve a particular computational speed.
-- Will provide a particular memory reduction.
-- Will solve every computationally difficult problem.
-- Will provide compatibility with every hardware configuration.
-- Will produce experimentally verified quantum behavior.
-
-Users are responsible for evaluating the software and validating its outputs before relying on them.
-
----
-
-# PART X — LIMITATION OF LIABILITY
-
-The limitation-of-liability provisions in Section 8 of Apache License 2.0 apply.
-
-To the extent permitted by applicable law, the developers and contributors are not liable for damages arising from use of the software, including loss of data, business interruption, system failure, inaccurate calculations, or other consequential damages.
-
-Nothing in this supplemental policy excludes liability that cannot legally be excluded under applicable law.
-
----
-
-# PART XI — SCIENTIFIC AND COMPUTATIONAL CLAIMS
-
-Quantum OneNess includes experimental and evolving computational technologies.
-
-These may include V-Qubits, mathematical photon representations, algebraic computation, mathematical reduction, symbolic execution, and cryptographic research demonstrations.
-
-The license does not constitute a guarantee or certification of scientific performance.
-
-Statements concerning performance, quantum properties, exact bit transportation, computational complexity, cryptographic recovery, material science, or mathematical breakthroughs must be evaluated according to reproducible technical evidence.
-
-A demonstration using a reduced-size or controlled test problem does not establish equivalent performance against arbitrary real-world problems.
-
-Users must independently verify results before deploying the software in safety-critical, financial, cryptographic, scientific, or production environments.
-
----
-
-# PART XII — SECURITY AND RESPONSIBLE USE
-
-Users are responsible for complying with applicable laws and regulations when using Quantum OneNess.
-
-The project is intended for legitimate software development, scientific research, mathematical exploration, education, testing, and authorized security research.
-
-Users must obtain appropriate authorization before testing systems, cryptographic implementations, keys, devices, or data that they do not own or control.
-
-The software license does not provide authorization to access third-party systems or information.
-
----
-
-# PART XIII — LICENSE IDENTIFICATION
-
-The official license identifier is:
-
-`Apache-2.0`
-
-Recommended source-file header:
-
-Copyright [YEAR] [COPYRIGHT HOLDER]
-
-SPDX-License-Identifier: Apache-2.0
-
-For files distributed under the project license, the recommended header should be included in the appropriate source-code comment format.
-
-The copyright holder must be identified accurately. If OneNess Technologies owns the applicable copyright, it may be identified as the copyright holder. Otherwise, the appropriate individual or legal entity must be named.
-
----
-
-# PART XIV — OFFICIAL PROJECT INFORMATION
-
-Project: Quantum OneNess
-
-Package: oneness
-
-Developer: OneNess Technologies
-
-Website: https://www.onenesstech.ca
-
-Installation:
-
-`pip install oneness`
-
-License: Apache License 2.0
-
-SPDX: Apache-2.0
-
-Official license text:
-
-https://www.apache.org/licenses/LICENSE-2.0.txt
-
----
-
-**Quantum OneNess — One Language. A New Approach to Computation.**
-
-Copyright [YEAR] [COPYRIGHT HOLDER].
-
-Licensed under the Apache License, Version 2.0.
+**Quantum OneNess — The Unified Language. The New Form of Computation.**
